@@ -40,3 +40,6 @@ next-env.d.ts
 .claude
 .bmad-core
 .mcp.json
+
+# Convex generated files
+convex/_generated/

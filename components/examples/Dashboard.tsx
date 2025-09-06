@@ -3,6 +3,7 @@
 import React from 'react'
 import { ProjectCard } from './ProjectCard'
 import { DeploymentPipeline } from './DeploymentPipeline'
+import { GitHubIntegration } from '../GitHubIntegration'
 import { Plus, Activity, TrendingUp, Users, Server } from 'lucide-react'
 
 export function Dashboard() {
